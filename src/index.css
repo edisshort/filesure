@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle diagonal hatch pattern utility for estimated/adjusted bars */
+.bg-hatched-amber {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(217, 119, 6, 0.14),
+    rgba(217, 119, 6, 0.14) 5px,
+    rgba(254, 243, 199, 0.5) 5px,
+    rgba(254, 243, 199, 0.5) 10px
+  );
+}
